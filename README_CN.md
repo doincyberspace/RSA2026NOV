@@ -13,13 +13,11 @@ r/rorochan_1999 是 2020 年 4 月建立的社区纪念与讨论板块。本存�
 建板起，至 **2026-10-26 板块被限制发帖前最后一条帖子**（u/Benjamin_Sanchez22
 发布的《Something that isn't talked about much about Rorochan.》）为止，无任何缺口。
 
-原板块近期已因无人管理而被删除；本存档保存其完整的公开历史。
-
 ## 在线发布
 
 - GitHub 仓库：<https://github.com/doincyberspace/RSA2026NOV>
 - Internet Archive：<https://archive.org/details/RSA2026NOV>
-- 网页版（Cloudflare Pages）：部署后把 \https://rsa2026nov.pages.dev  之类的域名补回本节
+- 网页版（Cloudflare Pages）： https://rsa2026nov.pages.dev/
 
 ## 手动上传指南（不用命令行）
 
@@ -61,13 +59,11 @@ r/rorochan_1999 是 2020 年 4 月建立的社区纪念与讨论板块。本存�
    → **Deploy**
 4. 完成，得到 `https://rsa2026nov.pages.dev` 之类的域名；把域名填回
    本文件"在线发布"一节与 about 页（about 页链接在构建脚本中改）
-5. **注意**：Pages 单文件上限 20 MB。唯一超限的文件
-   `site/assets/media/jynesa/DASH_1080.mp4` 已就地替换为 20 MB 以下的
-   **部署用转码副本**（23.7 MB 原始文件保留在 raw 包内，同 17sgdyz 替换
-   机制，记录见 `raw/media_substitutes.json`），因此 `site/` 文件夹可
-   直接上传 Pages。该转码仅重编码视频流（H.264 CRF 18，画质与源片肉眼
-   无差异）；音轨为逐比特相同（流复制，未重编码）。改用 R2 存大文件
-   不推荐，破坏离线完整性
+5. **注意**：Pages 单文件上限 20 MB，本站
+   `site/assets/media/jynesa/DASH_1080.mp4` 为 21.3 MB，会被拒。
+   两种处理：把该视频转码出 20 MB 以下的**部署用副本**（原始文件仍在
+   raw 包内，参照 17sgdyz 的替换机制），或改用 R2 存大文件（不推荐，
+   破坏离线完整性）。需要副本可让构建流程准备
 
 | 项目              | 数量                         |
 | --------------- | -------------------------- |
@@ -76,7 +72,7 @@ r/rorochan_1999 是 2020 年 4 月建立的社区纪念与讨论板块。本存�
 | 独立发帖者           | 909                        |
 | 帖子时间范围          | 2020-04-24 … 2026-10-26    |
 | 评论时间范围          | 2020-04-30 … 2026-10-29    |
-| 媒体文件（本地存档成功）    | 1,320 个（约 432 MB，含 18 个视频） |
+| 媒体文件（本地存档成功）    | 1,320 个（约 420 MB，含 18 个视频） |
 | 死链 / 未能获取       | 224 条（全部记录原因）              |
 
 ## 数据来源
@@ -85,35 +81,6 @@ r/rorochan_1999 是 2020 年 4 月建立的社区纪念与讨论板块。本存�
   升序分页遍历，免凭据；行数与其年度聚合统计逐项核对一致
 - 媒体：reddit CDN（i.redd.it / v.redd.it / 缩略图服务器），在网络代理环境下
   抓取；网络受限期间部分图片经公共图片代理 images.weserv.nl 取回
-
-## 技术流程
-
-1. **文本抓取**——Arctic Shift REST API（arctic-shift.photon-reddit.com），
-   按 `created_utc` 升序分页，采用"重叠游标"（after = 上一页最后时间戳
-   − 1s）加 ID 去重，修复排他游标丢失边界行的问题；422 超时按指数退避
-   重试。行数与 Arctic Shift 自身年度聚合统计逐项核对
-   （`raw/stats.json`）。全程不使用 Reddit API、无需凭据
-2. **媒体抓取**——从帖子 JSON 提取全部媒体 URL（i.redd.it / v.redd.it /
-   画廊 / 缩略图 / 外部图床），由 `tools/download_media.py` 按帖子 ID
-   组织下载。网络封锁期间图片经公共图片代理 images.weserv.nl 取回；
-   视频随后直连（代理环境下）补齐。所有失败逐条记录状态与原因于
-   `raw/dead_links.json`；文件类型经 magic-byte 校验
-   （`tools/scan_media.py`）
-3. **视频人工审核（强制暂停点）**——下载前全部 50 个视频条目经项目
-   负责人逐条审核（`video_review_CN.md` 及英/日译版）。标记为自杀直播
-   内容的 6 条从未下载，1 条放弃，20 条取回，23 条确认源站已删除；
-   另 2 条后因潜在版权风险移除（`raw/removed_media.json`、
-   `raw/video_decisions.json`）
-4. **音频回填（2026-12-19）**——v.redd.it 的 DASH 将视频与音频分作独立
-   文件；从各帖 `DASHPlaylist.mpd` 清单定位音频轨（`DASH_audio.mp4` /
-   `CMAF_AUDIO_64.mp4`）取回，并无损合流入 15 个已存档 mp4
-   （`tools/merge_audio.py`，记录见 `raw/audio_merge.json`）。其余 3 个
-   视频源上传本身无音轨，保持无声
-5. **站点构建**——`tools/build_site.py` 渲染整个站点（三语界面、
-   file:// 兼容、数据内联为 `window.POSTS`）；`tools/validate_site.py`
-   校验（0 错误）
-6. **打包发布**——Windows 自带 `tar` 按文件夹分包（raw / site / tools）；
-   文档 md 随目录分发；超过 100 MB 的包走 GitHub Releases
 
 ## 目录结构
 
@@ -176,9 +143,6 @@ rsa2026nov/
   23 个视频经重试确认为源站已删除（死链），1 个按审核决定放弃抓取（源站媒体
   损坏）；另因潜在版权风险移除 2 个视频（v71dzv、or0cpw）及其缩略图（原帖
   作者翻奏/转载的受版权保护作品）
-- **音频**：18 个已存档视频中的 15 个带有原音频轨（2026-12-19 将 v.redd.it
-  DASH 的独立音频流无损合流入 mp4，见 `raw/audio_merge.json`）；其余 3 个
-  （ivluuy、jlz7dc、jlz7q4）源上传本身不含音轨，保持无声
 - 其余全部内容（含对事件的严肃讨论）按原样归档，不做内容审查
 
 ## 已知限制
