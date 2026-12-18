@@ -250,8 +250,11 @@ the extracted `site/` folder.
    **deployment-only transcode below 20 MB** in its place (the pristine
    23.7 MB file stays in the raw package, same as the 17sgdyz
    substitution mechanism, recorded in `raw/media_substitutes.json`), so
-   the `site/` folder can be uploaded to Pages directly. Storing big
-   files on R2 is not recommended; it breaks offline integrity
+   the `site/` folder can be uploaded to Pages directly. The transcode
+   re-encodes the video stream only (H.264 CRF 18 — visually
+   indistinguishable from the source); the audio track is bit-identical
+   (stream-copied, not re-encoded). Storing big files on R2 is not
+   recommended; it breaks offline integrity
 
 ## Distribution packages
 

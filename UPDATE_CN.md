@@ -227,7 +227,8 @@
 
 - **唯一超限文件的部署转码**：`site/assets/media/jynesa/DASH_1080.mp4`
   （23.7 MB，超出 Cloudflare Pages 单文件 20 MB 上限）已转码为 4.75 MB
-  （H.264 CRF 18，音频流复制）并就地替换，`site/` 文件夹因此可直接上传
+  （H.264 CRF 18——仅视频流重编码、画质与源片肉眼无差异；音频流复制、
+  逐比特相同）并就地替换，`site/` 文件夹因此可直接上传
   Pages。23.7 MB 原始文件保留在 `raw/media/`；部署副本同时存于
   `raw/media_compressed/jynesa/DASH_1080.mp4`，替换记录见
   `raw/media_substitutes.json`（同 17sgdyz 机制）。站点现有任何文件

@@ -278,8 +278,9 @@ The user completed the human review of all video entries offline
 
 - **Deployment transcode for the one oversized file**:
   `site/assets/media/jynesa/DASH_1080.mp4` (23.7 MB, over the Cloudflare
-  Pages 20 MB per-file cap) was transcoded to 4.75 MB (H.264 CRF 18,
-  audio stream-copied) and now sits in its place, so the `site/` folder
+  Pages 20 MB per-file cap) was transcoded to 4.75 MB (H.264 CRF 18 —
+  video stream re-encoded, visually indistinguishable; audio
+  stream-copied, bit-identical) and now sits in its place, so the `site/` folder
   can be uploaded to Pages directly. The pristine 23.7 MB file stays in
   `raw/media/`; the deployment copy is also kept at
   `raw/media_compressed/jynesa/DASH_1080.mp4` and the substitution is

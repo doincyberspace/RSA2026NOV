@@ -265,8 +265,9 @@
 
 - **唯一の超限ファイルのデプロイ再エンコード**：
   `site/assets/media/jynesa/DASH_1080.mp4`（23.7 MB、Cloudflare Pages の
-  1 ファイル 20 MB 上限超過）を 4.75 MB に再エンコード（H.264 CRF 18、
-  音声はストリームコピー）して置き換え済み。これにより `site/` フォルダを
+  1 ファイル 20 MB 上限超過）を 4.75 MB に再エンコード（H.264 CRF 18——
+  映像ストリームのみ再エンコードで見た目の違いなし。音声はストリーム
+  コピーでビット同一）して置き換え済み。これにより `site/` フォルダを
   そのまま Pages にアップロードできる。原本 23.7 MB は `raw/media/` に
   無傷で残り、デプロイコピーは `raw/media_compressed/jynesa/DASH_1080.mp4`
   にも保存、置換記録は `raw/media_substitutes.json`（17sgdyz と同じ
