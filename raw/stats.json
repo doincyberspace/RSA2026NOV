@@ -1,0 +1,40 @@
+{
+ "submissions": {
+  "count": 1987,
+  "duplicate_ids": 0,
+  "rows_missing_required_fields": 0,
+  "missing_examples": [],
+  "earliest_utc": 1587761353,
+  "latest_utc": 1793026603,
+  "earliest_iso": "2020-04-24 20:49:13 UTC",
+  "latest_iso": "2026-10-26 14:56:43 UTC",
+  "distinct_authors": 909,
+  "deleted_authors_posts": 492
+ },
+ "comments": {
+  "count": 14052,
+  "duplicate_ids": 0,
+  "rows_missing_required_fields": 0,
+  "missing_examples": [],
+  "earliest_utc": 1588224703,
+  "latest_utc": 1793269077,
+  "earliest_iso": "2020-04-30 05:31:43 UTC",
+  "latest_iso": "2026-10-29 10:17:57 UTC",
+  "top_level": 7934,
+  "deleted_bodies": 458,
+  "removed_bodies": 681
+ },
+ "media": {
+  "items_in_index": 1551,
+  "downloaded_ok": 1328,
+  "dead_or_failed": 212,
+  "excluded_by_review": 7,
+  "skipped_by_review": 1,
+  "video_files_downloaded": 20,
+  "video_bytes": 225063616
+ },
+ "fetch_utc": 1794239879,
+ "fetch_iso": "2026-11-09 15:57:59 UTC",
+ "coverage": "complete public history of the subreddit, from 2020-04-24 (creation) to 2026-10-26 (last post before the subreddit was restricted)",
+ "source": "Arctic Shift (arctic-shift.photon-reddit.com API) for text; reddit CDN via local proxy for media; images.weserv.nl image proxy used for a subset during network restrictions"
+}

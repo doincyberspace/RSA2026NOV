@@ -1,0 +1,14 @@
+submissions: 1987
+comments: 14052
+media items extracted: 1565
+unique items: 1565
+  all 200/1565 processed
+  all 400/1565 processed
+  all 600/1565 processed
+  all 800/1565 processed
+  all 1000/1565 processed
+  all 1200/1565 processed
+  all 1400/1565 processed
+  all complete: 1565
+downloaded=1052 failed=510 not-media-links=3
+video/audio files found: 0 (see media_av_scan.json)

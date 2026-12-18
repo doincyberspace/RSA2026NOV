@@ -1,0 +1,6 @@
+  ! URLError: <urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>, retry in 5s
+  ! URLError: <urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>, retry in 10s
+  ! URLError: <urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>, retry in 20s
+  ! URLError: <urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>, retry in 40s
+  ! URLError: <urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>, retry in 80s
+cross-check ABORTED (optional step): pullpush unavailable

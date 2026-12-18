@@ -1,0 +1,10 @@
+{
+  "excluded": ["1vzchqi", "iey3u4", "ioqdkl", "ix4wpm", "jnkw33", "kvr2s9"],
+  "excluded_reason": "人工审核（video_review.md）标记剔除：自杀直播原视频/切片、或内容不当的视频条目，其视频文件与预览缩略图一律不得进入任何交付物",
+  "give_up": ["v1jeye"],
+  "give_up_reason": "人工审核注明：源站媒体处理报错（浏览器显示“处理此媒体时出错”），放弃抓取；保留已取回的缩略图",
+  "not_reviewed": ["p14mbv"],
+  "not_reviewed_reason": "清单生成遗漏（is_video=false 但 domain=v.redd.it），标题为嘲讽逝者内容；按未剔除规则重试，结果提交打包前确认",
+  "retry_all_dead": true,
+  "retry_all_dead_reason": "代理（v2rayN 127.0.0.1:20808）恢复直连能力后，重试 dead_links.json 全部失败项"
+}

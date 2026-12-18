@@ -1,0 +1,23 @@
+{
+ "removed": [
+  "media/1vzchqi/dDd6anhwdHF0c2xoMQ0RzukAcZmgziFBNPsFzqXl--hJGzUN46JDIpT2xMhc.jpeg"
+ ],
+ "reason": "人工审核剔除条目 1vzchqi 的视频预览缩略图（黑屏）；该视频文件已按决定不下载，其缩略图一并从交付物移除",
+ "excluded_posts_video": [
+  "1vzchqi",
+  "iey3u4",
+  "ioqdkl",
+  "ix4wpm",
+  "jnkw33",
+  "kvr2s9"
+ ],
+ "copyright_removed": {
+  "date": "2026-11-10",
+  "posts": [
+   "v71dzv",
+   "or0cpw"
+  ],
+  "reason": "potential copyright infringement (user decision; the two videos that the human review had noted as copyright-risky)",
+  "files": []
+ }
+}
