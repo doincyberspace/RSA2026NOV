@@ -614,10 +614,11 @@ Executed against this list under a network proxy environment:
   the source (403) after retries, including p14mbv (a mocking video
   missed by the list generation and never individually reviewed;
   not retrieved, source 403)
-- **No audio track**: all retrieved video files are silent — v.redd.it
-  serves video and audio as separate DASH streams and only the video-only
-  file was retrieved, so none of the local mp4 files contains an audio
-  track
+- **Audio restored (2026-12-19)**: the separate DASH audio track
+  (`DASH_audio.mp4` / `CMAF_AUDIO_64.mp4`, located via each post's
+  `DASHPlaylist.mpd` manifest) was fetched and losslessly muxed into 15 of
+  the archived videos; ivluuy, jlz7dc and jlz7q4 have no audio track at
+  the source and remain silent. See `raw/audio_merge.json`
 
 ## Appendix: original URL list of all video entries (the video items of dead_links)
 

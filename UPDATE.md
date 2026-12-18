@@ -239,3 +239,35 @@ The user completed the human review of all video entries offline
 - **Note**: `site/assets/media/jynesa/DASH_1080.mp4` (21.3MB) exceeds
   Cloudflare Pages' 20MB per-file limit; the guide documents the
   remedies (deployment-only compressed copy / R2) for when it is needed
+
+## Round 10 (2026-12-19): audio restoration, technical-process docs, AGENTS.md
+
+### Done
+
+- **Audio restored for 15/18 videos**: v.redd.it serves video and audio as
+  separate DASH files; the audio track listed in each post's
+  `DASHPlaylist.mpd` (`DASH_audio.mp4`, or `CMAF_AUDIO_64.mp4` for
+  CMAF-era uploads) was fetched and losslessly muxed (ffmpeg stream copy)
+  into the archived mp4 files — the `raw/media/` and `site/assets/media/`
+  copies were replaced in place, same filenames. New tool
+  `tools/merge_audio.py`; full per-post record in `raw/audio_merge.json`.
+  The other 3 videos (ivluuy, jlz7dc, jlz7q4) have no audio track at the
+  source and remain silent
+- **AV inventory refreshed**: `media_av_scan.json` / `media_av_review.txt`
+  regenerated against the current raw tree (18 videos, ~123.5 MB total,
+  same magic-byte verification as before)
+- **README gained a "Technical process" section** (trilingual): the full
+  pipeline from the Arctic Shift text crawl (overlap cursor, backoff,
+  aggregate verification) through media crawl, the human video-review
+  halt point, audio restoration, site build, to packaging/publishing
+- **New trilingual `AGENTS.md`**: repo purpose and content warning, hard
+  rules (excluded entries never to be fetched, raw/ is additive-only,
+  file:// constraint, trilingual parity), and the build/verify/package
+  commands
+- **Figures updated**: media volume ~420 MB -> ~432 MB; jynesa
+  `DASH_1080.mp4` 21.3 MB -> 23.7 MB (Cloudflare Pages note)
+
+### Data changes
+
+- Videos: 18 files, 15 now carry an aac audio track (~+8.8 MB)
+- Media total: 1,320 files, ~432 MB

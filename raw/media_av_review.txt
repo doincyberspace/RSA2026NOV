@@ -1,26 +1,26 @@
 VIDEO/AUDIO FILE REVIEW - mandatory before deliverables
 ======================================================================
 
-total video/audio files: 20
+total video/audio files: 18
 flagged HIGH/MEDIUM risk: 2
 keywords used for flagging: suicide, suicidal, livestream, live stream, live-stream, footage, leak, recording, recorded, jump, jumped, hanging, death, dead, dying, died, kill, killed, goro, ぐろ, 自殺, 自殺, 死亡, 死体, 生配信, 生放送, 配信, 飛降, 飛び降, 首吊, リスカ, 動画, 実写
 
 [LOW] media\1vazetc\CMAF_720.mp4
-    size=2290072 bytes  type=mp4 (ext .mp4)
+    size=2835110 bytes  type=mp4 (ext .mp4)
     post_id=1vazetc  author=random7244  created_utc=1785430795
     title=.
     permalink=/r/Rorochan_1999/comments/1vazetc/_/
     url=https://v.redd.it/64y9lcdeeegh1
 
 [LOW] media\iee6uz\DASH_480.mp4
-    size=7345391 bytes  type=mp4 (ext .mp4)
+    size=8111021 bytes  type=mp4 (ext .mp4)
     post_id=iee6uz  author=TawmanPlays  created_utc=1598080866
     title=4s-5s split-trimmed from original archives- Showing her actually playing the piano... Rest In Peace.
     permalink=/r/Rorochan_1999/comments/iee6uz/4s5s_splittrimmed_from_original_archives_showing/
     url=https://v.redd.it/gapeg8949ii51
 
 [LOW] media\ipn8u3\DASH_1080.mp4
-    size=17867178 bytes  type=mp4 (ext .mp4)
+    size=18370063 bytes  type=mp4 (ext .mp4)
     post_id=ipn8u3  author=Safe-Anywhere-2421  created_utc=1599679814
     title=Just a little drawing hehe (posted on my YouTube channel Lola_Lola)
     permalink=/r/Rorochan_1999/comments/ipn8u3/just_a_little_drawing_hehe_posted_on_my_youtube/
@@ -34,21 +34,21 @@ keywords used for flagging: suicide, suicidal, livestream, live stream, live-str
     url=https://v.redd.it/byxpnqx791o51
 
 [LOW] media\j4pjiu\DASH_1080.mp4
-    size=4302324 bytes  type=mp4 (ext .mp4)
+    size=4431760 bytes  type=mp4 (ext .mp4)
     post_id=j4pjiu  author=TheCorrectCroissant  created_utc=1601769906
     title=Okay so I’m making a Utau cover. Should I make the tempo faster?
     permalink=/r/Rorochan_1999/comments/j4pjiu/okay_so_im_making_a_utau_cover_should_i_make_the/
     url=https://v.redd.it/cuvbl93oyyq51
 
 [LOW] media\j7f0pa\DASH_720.mp4
-    size=3060960 bytes  type=mp4 (ext .mp4)
+    size=3242683 bytes  type=mp4 (ext .mp4)
     post_id=j7f0pa  author=Rits_U  created_utc=1602170626
     title=I found this on Tik Tok, nothing else (sorry if my english is bad)
     permalink=/r/Rorochan_1999/comments/j7f0pa/i_found_this_on_tik_tok_nothing_else_sorry_if_my/
     url=https://v.redd.it/zhqsxhm92wr51
 
 [LOW] media\ja8nry\DASH_720.mp4
-    size=1239137 bytes  type=mp4 (ext .mp4)
+    size=1496744 bytes  type=mp4 (ext .mp4)
     post_id=ja8nry  author=MomokiSakura666  created_utc=1602573804
     title=That's very disrespectful, and the creator who made this tiktok is a Rorochan wannabe. (Someone already made a similar post of this so credit to u/Itsuwarisekai)
     permalink=/r/Rorochan_1999/comments/ja8nry/thats_very_disrespectful_and_the_creator_who_made/
@@ -69,28 +69,28 @@ keywords used for flagging: suicide, suicidal, livestream, live stream, live-str
     url=https://v.redd.it/0uzimcxbdlw51
 
 [LOW] media\jn7ypf\DASH_1080.mp4
-    size=15519438 bytes  type=mp4 (ext .mp4)
+    size=15927480 bytes  type=mp4 (ext .mp4)
     post_id=jn7ypf  author=WoShiAnima  created_utc=1604399054
     title=I’m planning something
     permalink=/r/Rorochan_1999/comments/jn7ypf/im_planning_something/
     url=https://v.redd.it/6z4ywlp910x51
 
 [LOW] media\jpy6gz\DASH_720.mp4
-    size=3243889 bytes  type=mp4 (ext .mp4)
+    size=3437142 bytes  type=mp4 (ext .mp4)
     post_id=jpy6gz  author=TheCorrectCroissant  created_utc=1604782651
     title=hi im back. This is a small utau project ive been working on.
     permalink=/r/Rorochan_1999/comments/jpy6gz/hi_im_back_this_is_a_small_utau_project_ive_been/
     url=https://v.redd.it/wtv8efy6tvx51
 
 [LOW] media\jtnupb\DASH_480.mp4
-    size=5200095 bytes  type=mp4 (ext .mp4)
+    size=5811301 bytes  type=mp4 (ext .mp4)
     post_id=jtnupb  author=Helpmeplsandthanku  created_utc=1605299713
     title=Made this video. This was going to be posted to my channel on November 22 but I decided to post it here instead. I'm sorry if this is disrespectful, I'll delete it if it is.
     permalink=/r/Rorochan_1999/comments/jtnupb/made_this_video_this_was_going_to_be_posted_to_my/
     url=https://v.redd.it/bjmg42uei2z51
 
 [HIGH] media\jynesa\DASH_1080.mp4
-    size=22343258 bytes  type=mp4 (ext .mp4)
+    size=24845754 bytes  type=mp4 (ext .mp4)
     post_id=jynesa  author=Lazui-l  created_utc=1606010422
     title=Ruru’s suicide show on a livestream Utau cover with Kazehiki (credits in the comments)
     permalink=/r/Rorochan_1999/comments/jynesa/rurus_suicide_show_on_a_livestream_utau_cover/
@@ -98,52 +98,38 @@ keywords used for flagging: suicide, suicidal, livestream, live stream, live-str
     risk keywords: suicide, livestream
 
 [LOW] media\kwygb5\DASH_360.mp4
-    size=1091016 bytes  type=mp4 (ext .mp4)
+    size=1255936 bytes  type=mp4 (ext .mp4)
     post_id=kwygb5  author=Horsesexx  created_utc=1610599021
     title=Tribute to rorochan plz watch
     permalink=/r/Rorochan_1999/comments/kwygb5/tribute_to_rorochan_plz_watch/
     url=https://v.redd.it/r6qtdecb78b61
 
 [LOW] media\nfpmeo\DASH_720.mp4
-    size=4288639 bytes  type=mp4 (ext .mp4)
+    size=4542619 bytes  type=mp4 (ext .mp4)
     post_id=nfpmeo  author=sekaiisick  created_utc=1621380475
     title=found this
     permalink=/r/Rorochan_1999/comments/nfpmeo/found_this/
     url=https://v.redd.it/l5jtb2m2ryz61
 
 [LOW] media\or0bxh\DASH_480.mp4
-    size=9833809 bytes  type=mp4 (ext .mp4)
+    size=10932048 bytes  type=mp4 (ext .mp4)
     post_id=or0bxh  author=IsakZaki  created_utc=1627168455
     title=Hajimete no Chuu 『はじめてのチュウ』
     permalink=/r/Rorochan_1999/comments/or0bxh/hajimete_no_chuu_はじめてのチュウ/
     url=https://v.redd.it/grtu2ioot8d71
 
-[LOW] media\or0cpw\DASH_480.mp4
-    size=36550853 bytes  type=mp4 (ext .mp4)
-    post_id=or0cpw  author=IsakZaki  created_utc=1627168537
-    title=Sayonara Jinrui 『さよなら人類』
-    permalink=/r/Rorochan_1999/comments/or0cpw/sayonara_jinrui_さよなら人類/
-    url=https://v.redd.it/iqu2t6sst8d71
-
 [LOW] media\qotnv5\DASH_1080.mp4
-    size=8864442 bytes  type=mp4 (ext .mp4)
+    size=9215640 bytes  type=mp4 (ext .mp4)
     post_id=qotnv5  author=[deleted]  created_utc=1636307140
     title=I found this video on Instagram
     permalink=/r/Rorochan_1999/comments/qotnv5/i_found_this_video_on_instagram/
     url=https://v.redd.it/4ib7i5tkn7y71
 
 [MEDIUM] media\r0v6c6\DASH_480.mp4
-    size=11587810 bytes  type=mp4 (ext .mp4)
+    size=12916926 bytes  type=mp4 (ext .mp4)
     post_id=r0v6c6  author=Actual-Week-5607  created_utc=1637724399
     title=Rest In Peace to her I know tomorrow is her 8th memorial pasting but she really love this anime maga show magical princess minky momo but this pre Recording is the final episode called The Bridge Over Dreams air on December 23, 1992 I’m going to have a moment of peace
     permalink=/r/Rorochan_1999/comments/r0v6c6/rest_in_peace_to_her_i_know_tomorrow_is_her_8th/
     url=https://v.redd.it/zvaskrfrpg181
     risk keywords: recording
-
-[LOW] media\v71dzv\DASH_720.mp4
-    size=68295310 bytes  type=mp4 (ext .mp4)
-    post_id=v71dzv  author=FuriosKN  created_utc=1654621212
-    title=so I noticed the song inspired by this tragedy had its music video taken down, I still have it for those who miss it. (downloadable version with sound in comments)
-    permalink=/r/Rorochan_1999/comments/v71dzv/so_i_noticed_the_song_inspired_by_this_tragedy/
-    url=https://v.redd.it/gljacfg9c8491
 

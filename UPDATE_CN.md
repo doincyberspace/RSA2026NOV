@@ -193,3 +193,30 @@
 - **提示**：`site/assets/media/jynesa/DASH_1080.mp4`（21.3MB）超出
   Cloudflare Pages 的 20MB 单文件上限，已在指南中写明处理方案
   （部署用压缩副本 / R2），需要时再做
+
+## Round 10（2026-12-19）：音频回填、技术流程文档、AGENTS.md
+
+### 已完成
+
+- **18 个视频中的 15 个回填音频**：v.redd.it 的 DASH 将视频与音频分作
+  独立文件；从各帖 `DASHPlaylist.mpd` 清单定位音频轨（`DASH_audio.mp4`，
+  CMAF 时代上传为 `CMAF_AUDIO_64.mp4`）取回，经 ffmpeg 流复制无损合流入
+  已存档 mp4——`raw/media/` 与 `site/assets/media/` 两份同步替换，文件名
+  不变。新增工具 `tools/merge_audio.py`；逐帖记录见
+  `raw/audio_merge.json`。其余 3 个视频（ivluuy、jlz7dc、jlz7q4）源上传
+  本身无音轨，保持无声
+- **刷新音视频清单**：`media_av_scan.json` / `media_av_review.txt` 按
+  当前 raw 目录重新生成（18 个视频，合计约 123.5 MB，magic-byte 校验
+  同前）
+- **README 新增"技术流程"一节**（三语）：从 Arctic Shift 文本抓取
+  （重叠游标、退避重试、聚合核对）到媒体抓取、视频人工审核暂停点、
+  音频回填、站点构建、打包发布的完整管线
+- **新增三语 `AGENTS.md`**：项目性质与内容警告、硬性规则（剔除条目永不
+  抓取、raw/ 只增不改、file:// 约束、三语同步）与构建/校验/打包命令
+- **数字更新**：媒体总量约 420 MB → 约 432 MB；jynesa `DASH_1080.mp4`
+  21.3 MB → 23.7 MB（Cloudflare Pages 说明）
+
+### 数据变化
+
+- 视频：18 个文件，其中 15 个现含 aac 音轨（约 +8.8 MB）
+- 媒体总量：1,320 个文件，约 432 MB
