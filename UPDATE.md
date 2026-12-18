@@ -271,3 +271,30 @@ The user completed the human review of all video entries offline
 
 - Videos: 18 files, 15 now carry an aac audio track (~+8.8 MB)
 - Media total: 1,320 files, ~432 MB
+
+## Round 11 (2026-12-19): Cloudflare-ready deployment copy, repackaging, Release "RSA2026NOV"
+
+### Done
+
+- **Deployment transcode for the one oversized file**:
+  `site/assets/media/jynesa/DASH_1080.mp4` (23.7 MB, over the Cloudflare
+  Pages 20 MB per-file cap) was transcoded to 4.75 MB (H.264 CRF 18,
+  audio stream-copied) and now sits in its place, so the `site/` folder
+  can be uploaded to Pages directly. The pristine 23.7 MB file stays in
+  `raw/media/`; the deployment copy is also kept at
+  `raw/media_compressed/jynesa/DASH_1080.mp4` and the substitution is
+  recorded in `raw/media_substitutes.json` (same mechanism as 17sgdyz).
+  No site file exceeds 20 MB now
+- **README notes the subreddit deletion** (trilingual): the original
+  r/rorochan_1999 was recently deleted after remaining unmoderated; the
+  archive preserves its complete public history
+- **Repackaged the three tar.gz packages** from the current tree
+  (`raw` without `.inprogress`, `site`, `tools` without `__pycache__`)
+- **Published GitHub Release `RSA2026NOV`** with the three tar.gz
+  packages and the ten trilingual md documents as release assets
+
+### Data changes
+
+- Site: no file above 20 MB (jynesa deployment copy 4.75 MB)
+- Raw: unchanged except the new `media_compressed/jynesa/` copy and the
+  `media_substitutes.json` entry

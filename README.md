@@ -17,6 +17,9 @@ subreddit. After the subreddit was restricted, this archive preserves its
 the last post before the restriction** ("Something that isn't talked about much
 about Rorochan." by u/Benjamin_Sanchez22), with no gaps.
 
+The original subreddit has recently been deleted after remaining
+unmoderated; this archive preserves its complete public history.
+
 ## Published online
 
 - GitHub repository: <https://github.com/doincyberspace/RSA2026NOV>
@@ -242,12 +245,13 @@ the extracted `site/` folder.
 4. Done: you get a `https://rsa2026nov.pages.dev` style domain; write it
    back into the "Published online" section of this README and the about
    page (the about-page links live in the build script)
-5. **Note**: Pages caps a single file at 20 MB, and
-   `site/assets/media/jynesa/DASH_1080.mp4` is 23.7 MB and will be
-   rejected. Two options: transcode a **deployment-only copy** below
-   20 MB (the pristine file stays in the raw package, same as the 17sgdyz
-   substitution mechanism), or store big files on R2 (not recommended;
-   it breaks offline integrity). The build pipeline can prepare the copy
+5. **Note**: Pages caps a single file at 20 MB. The one oversized file,
+   `site/assets/media/jynesa/DASH_1080.mp4`, already has a
+   **deployment-only transcode below 20 MB** in its place (the pristine
+   23.7 MB file stays in the raw package, same as the 17sgdyz
+   substitution mechanism, recorded in `raw/media_substitutes.json`), so
+   the `site/` folder can be uploaded to Pages directly. Storing big
+   files on R2 is not recommended; it breaks offline integrity
 
 ## Distribution packages
 

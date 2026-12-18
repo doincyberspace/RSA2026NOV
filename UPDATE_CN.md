@@ -220,3 +220,27 @@
 
 - 视频：18 个文件，其中 15 个现含 aac 音轨（约 +8.8 MB）
 - 媒体总量：1,320 个文件，约 432 MB
+
+## Round 11（2026-12-19）：Cloudflare 直传部署副本、重新打包、发布 Release "RSA2026NOV"
+
+### 已完成
+
+- **唯一超限文件的部署转码**：`site/assets/media/jynesa/DASH_1080.mp4`
+  （23.7 MB，超出 Cloudflare Pages 单文件 20 MB 上限）已转码为 4.75 MB
+  （H.264 CRF 18，音频流复制）并就地替换，`site/` 文件夹因此可直接上传
+  Pages。23.7 MB 原始文件保留在 `raw/media/`；部署副本同时存于
+  `raw/media_compressed/jynesa/DASH_1080.mp4`，替换记录见
+  `raw/media_substitutes.json`（同 17sgdyz 机制）。站点现有任何文件
+  均不超过 20 MB
+- **README 注明原板块删除**（三语）：r/rorochan_1999 原板块近期因无人
+  管理而被删除；本存档保存其完整公开历史
+- **从当前目录树重新打包三个 tar.gz**（raw 排除 `.inprogress`、site、
+  tools 排除 `__pycache__`）
+- **发布 GitHub Release `RSA2026NOV`**：以三个 tar.gz 包与十份三语
+  md 文档作为 release 资产
+
+### 数据变化
+
+- 站点：无超过 20 MB 的文件（jynesa 部署副本 4.75 MB）
+- raw：除新增 `media_compressed/jynesa/` 副本与
+  `media_substitutes.json` 记录外无变化

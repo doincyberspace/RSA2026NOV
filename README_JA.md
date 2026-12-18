@@ -17,6 +17,9 @@ r/rorochan_1999 は 2020 年 4 月に開設されたコミュニティ追悼・�
 （u/Benjamin_Sanchez22《Something that isn't talked about much about
 Rorochan.》）まで、欠落なし。
 
+元のサブレディットは最近、管理されないまま削除されました。本アーカイブは
+その完全な公開履歴を保存しています。
+
 
 ## オンライン公開
 
@@ -70,12 +73,13 @@ tar.gz 3 つ（raw / site / tools）、md ドキュメント、展開した `sit
 4. 完了すると `https://rsa2026nov.pages.dev` 形式のドメインが
    付くので、この README の「オンライン公開」と about ページ
    （about ページのリンクはビルドスクリプト内にある）に書き戻す
-5. **注意**: Pages は 1 ファイル 20 MB 上限。
-   `site/assets/media/jynesa/DASH_1080.mp4` は 23.7 MB で弾かれる。
-   対処法: 20 MB 以下に再エンコードした**デプロイ専用コピー**を
-   作る（原本は raw パッケージ内で無傷、17sgdyz と同じ置換仕組み）、
-   または R2 に大ファイルを置く（オフライン完全性が壊れるため
-   非推奨）。コピーが必要ならビルド流程で用意可能
+5. **注意**: Pages は 1 ファイル 20 MB 上限。唯一の超限ファイル
+   `site/assets/media/jynesa/DASH_1080.mp4` は、すでに 20 MB 以下の
+   **デプロイ専用再エンコードコピー**と置き換え済み（原本 23.7 MB は
+   raw パッケージに無傷で残る。17sgdyz と同じ置換仕組み、記録は
+   `raw/media_substitutes.json`）。そのため `site/` フォルダはそのまま
+   Pages にアップロードできる。R2 に大ファイルを置くのはオフライン
+   完全性が壊れるため非推奨
 
 
 | 項目 | 数量 |

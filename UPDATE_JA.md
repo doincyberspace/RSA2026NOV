@@ -258,3 +258,29 @@
 
 - 動画：18 ファイル、うち 15 本に aac 音声トラックあり（約 +8.8 MB）
 - メディア総量：1,320 ファイル、約 432 MB
+
+## Round 11（2026-12-19）：Cloudflare 直伝デプロイコピー、再パッケージ、Release「RSA2026NOV」公開
+
+### 完了
+
+- **唯一の超限ファイルのデプロイ再エンコード**：
+  `site/assets/media/jynesa/DASH_1080.mp4`（23.7 MB、Cloudflare Pages の
+  1 ファイル 20 MB 上限超過）を 4.75 MB に再エンコード（H.264 CRF 18、
+  音声はストリームコピー）して置き換え済み。これにより `site/` フォルダを
+  そのまま Pages にアップロードできる。原本 23.7 MB は `raw/media/` に
+  無傷で残り、デプロイコピーは `raw/media_compressed/jynesa/DASH_1080.mp4`
+  にも保存、置換記録は `raw/media_substitutes.json`（17sgdyz と同じ
+  仕組み）。サイトに 20 MB 超のファイルはなくなった
+- **README にサブレディット削除を注記**（三言語）：r/rorochan_1999 の
+  元サブレディットは最近、管理されないまま削除された。本アーカイブは
+  その完全な公開履歴を保存する
+- **現在のツリーから tar.gz 3 パッケージを再作成**（raw は `.inprogress`
+  除外、site、tools は `__pycache__` 除外）
+- **GitHub Release「RSA2026NOV」を公開**：tar.gz 3 パッケージと三言語
+  md ドキュメント 10 ファイルをリリース資産としてアップロード
+
+### データ変更
+
+- サイト：20 MB 超のファイルなし（jynesa デプロイコピー 4.75 MB）
+- raw：新規の `media_compressed/jynesa/` コピーと
+  `media_substitutes.json` 記録以外は変更なし

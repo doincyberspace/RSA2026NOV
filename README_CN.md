@@ -13,6 +13,8 @@ r/rorochan_1999 是 2020 年 4 月建立的社区纪念与讨论板块。本存�
 建板起，至 **2026-10-26 板块被限制发帖前最后一条帖子**（u/Benjamin_Sanchez22
 发布的《Something that isn't talked about much about Rorochan.》）为止，无任何缺口。
 
+原板块近期已因无人管理而被删除；本存档保存其完整的公开历史。
+
 ## 在线发布
 
 - GitHub 仓库：<https://github.com/doincyberspace/RSA2026NOV>
@@ -59,11 +61,11 @@ r/rorochan_1999 是 2020 年 4 月建立的社区纪念与讨论板块。本存�
    → **Deploy**
 4. 完成，得到 `https://rsa2026nov.pages.dev` 之类的域名；把域名填回
    本文件"在线发布"一节与 about 页（about 页链接在构建脚本中改）
-5. **注意**：Pages 单文件上限 20 MB，本站
-   `site/assets/media/jynesa/DASH_1080.mp4` 为 23.7 MB，会被拒。
-   两种处理：把该视频转码出 20 MB 以下的**部署用副本**（原始文件仍在
-   raw 包内，参照 17sgdyz 的替换机制），或改用 R2 存大文件（不推荐，
-   破坏离线完整性）。需要副本可让构建流程准备
+5. **注意**：Pages 单文件上限 20 MB。唯一超限的文件
+   `site/assets/media/jynesa/DASH_1080.mp4` 已就地替换为 20 MB 以下的
+   **部署用转码副本**（23.7 MB 原始文件保留在 raw 包内，同 17sgdyz 替换
+   机制，记录见 `raw/media_substitutes.json`），因此 `site/` 文件夹可
+   直接上传 Pages。改用 R2 存大文件不推荐，破坏离线完整性
 
 | 项目              | 数量                         |
 | --------------- | -------------------------- |
