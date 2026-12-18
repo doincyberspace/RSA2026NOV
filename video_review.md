@@ -614,6 +614,10 @@ Executed against this list under a network proxy environment:
   the source (403) after retries, including p14mbv (a mocking video
   missed by the list generation and never individually reviewed;
   not retrieved, source 403)
+- **No audio track**: all retrieved video files are silent — v.redd.it
+  serves video and audio as separate DASH streams and only the video-only
+  file was retrieved, so none of the local mp4 files contains an audio
+  track
 
 ## Appendix: original URL list of all video entries (the video items of dead_links)
 

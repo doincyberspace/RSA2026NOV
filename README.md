@@ -117,6 +117,9 @@ human review).
   deleted from the source after retrial (dead links), one was given up per
   review decision (source media corrupt), and 2 (v71dzv, or0cpw) were later
   removed with their thumbnails due to potential copyright risk
+- **The archived video files are silent**: all 18 local mp4 files contain no
+  audio track — v.redd.it delivers video and audio as separate DASH streams,
+  and only the video-only file was archived
 - All remaining content (including serious discussion of the incident) is
   archived as-is, without additional content moderation
 
